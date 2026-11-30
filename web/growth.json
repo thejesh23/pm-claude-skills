@@ -128,14 +128,21 @@
    "pypi_month": 355,
    "stars": 1595,
    "forks": 286
+  },
+  {
+   "date": "2026-11-30",
+   "npm_month": 11626,
+   "pypi_month": 635,
+   "stars": 1623,
+   "forks": 296
   }
  ],
  "latest": {
-  "date": "2026-11-23",
-  "npm_month": 10665,
-  "pypi_month": 355,
-  "stars": 1595,
-  "forks": 286
+  "date": "2026-11-30",
+  "npm_month": 11626,
+  "pypi_month": 635,
+  "stars": 1623,
+  "forks": 296
  },
- "updated": "2026-11-23"
+ "updated": "2026-11-30"
 }
