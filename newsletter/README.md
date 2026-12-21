@@ -3,6 +3,7 @@
 A once-a-week minute on doing professional work with AI — auto-generated from the catalog, so it ships with no manual effort. Each issue also carries a spoken **show script** ready for text-to-speech.
 
 ## Issues
+- [2026-w52](2026-w52.md)
 - [2026-w51](2026-w51.md)
 - [2026-w50](2026-w50.md)
 - [2026-w49](2026-w49.md)
